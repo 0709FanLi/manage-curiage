@@ -1,0 +1,41 @@
+{
+  "name": "ai-growth-engine-frontend",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "axios": "^1.6.0",
+    "element-plus": "^2.4.0",
+    "pinia": "^2.1.0",
+    "vue": "^3.3.0",
+    "vue-router": "^4.2.0"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.56.1",
+    "@vitejs/plugin-vue": "^4.5.0",
+    "typescript": "^5.9.3",
+    "vite": "^5.0.0",
+    "vue-tsc": "^3.1.5"
+  },
+  "description": "这是一个企业级 AI 管理后台的前端项目，基于 Vue3 和 Element Plus 构建。 后端服务复用现有的健康应用后端，通过 API 接口进行交互。",
+  "main": "index.js",
+  "directories": {
+    "doc": "docs"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/0709FanLi/healty-manage.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/0709FanLi/healty-manage/issues"
+  },
+  "homepage": "https://github.com/0709FanLi/healty-manage#readme"
+}

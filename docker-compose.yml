@@ -1,0 +1,20 @@
+version: '3.8'
+
+services:
+  healty-manage-frontend:
+    build:
+      context: .
+      dockerfile: Dockerfile.prod
+    container_name: healty-manage-frontend
+    ports:
+      - "8013:80"
+    volumes:
+      - ./nginx.conf:/etc/nginx/conf.d/default.conf
+    networks:
+      - default
+      - rag_net
+
+networks:
+  rag_net:
+    external: true
+    name: healthy-rag_default
